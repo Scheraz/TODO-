@@ -1,0 +1,111 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+:root {
+  --primary-color: #8052ec;
+  --primary-dark: #662cec;
+  --secondary-color: #d161ff;
+}
+
+*,
+*:before,
+*:after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  gap: 2rem;
+}
+.container {
+  width: 100%;
+  max-width: 500px;
+  padding: 1rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 2px 0 5px 5px rgba(0, 0, 0, 0.1);
+}
+
+.form {
+  display: flex; /* put input and button in one row */
+  width: 100%; /* take full container width */
+  gap: 0.5rem; /* small space between them */
+}
+
+.form input {
+  flex: 1; /* expand to fill available space */
+  padding: 0.9rem;
+  border-radius: 8px;
+  border: 2px solid #919191;
+  font-family: inherit;
+}
+
+.form input:focus {
+  border: 2px solid var(--primary-color);
+  outline: none;
+}
+
+.form button {
+  flex-shrink: 0;
+  padding: 0.9rem 1.5rem;
+  border-radius: 8px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form button:hover {
+  background-color: var(--primary-dark);
+}
+
+.item-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 0.5px solid #91919194;
+  padding: 1rem 0;
+}
+
+.item-list button {
+  padding: 0.5rem 0.5rem;
+  border: none;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.item-list button:hover {
+  background-color: var(--primary-dark);
+}
+
+.completed {
+  color: #ccc; /* lighter text */
+  text-decoration: line-through; /* strikethrough */
+}
+
+.item-list p {
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
